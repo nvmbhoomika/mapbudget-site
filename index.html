@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MapBudget | Travel Smart. Split the Bill. Make Memories.</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+🌍 MapBudget
+</div>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#planner">Plan Trip</a></li>
+
+<li><a href="#packages">Packages</a></li>
+
+<li><a href="#">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<header class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>
+Travel Smart.<br>
+Split the Bill.<br>
+Make Memories.
+</h1>
+
+<p>
+
+Plan affordable college trips with your friends.
+Discover destinations, compare packages and split
+expenses in seconds.
+
+</p>
+
+<a href="#planner" class="btn">
+
+Start Planning →
+
+</a>
+
+</div>
+
+</header>
+
+<section id="about">
+
+<div class="container">
+
+<h2>
+
+Who Are We?
+
+</h2>
+
+<p>
+
+MapBudget is specially designed for college students who love travelling
+but don't want to spend a fortune.
+
+Whether you're planning a quick weekend trip,
+a trekking adventure,
+or a camping experience with friends,
+MapBudget helps you estimate your budget,
+split expenses,
+compare travel styles
+and choose the perfect package.
+
+Our goal is simple:
+
+<b>
+Travel More.
+Spend Less.
+Create More Memories.
+</b>
+
+</p>
+
+<div class="features">
+
+<div class="feature">
+
+🎓
+
+<h3>
+
+Made For Students
+
+</h3>
+
+<p>
+
+Affordable packages specially curated for college students.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+💸
+
+<h3>
+
+Split Expenses
+
+</h3>
+
+<p>
+
+Automatically calculate per-person costs.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+🏕️
+
+<h3>
+
+Adventure Awaits
+
+</h3>
+
+<p>
+
+Sightseeing,
+trekking,
+camping,
+bonfire and more.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+🛵
+
+<h3>
+
+Travel Smart
+
+</h3>
+
+<p>
+
+Use HRTC buses,
+shared taxis,
+Volvo,
+trains,
+or even rent scooties
+to reduce costs.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="planner">
+
+<div class="container">
+
+<h2>Plan Your Trip ✈️</h2>
+
+<p class="planner-subtitle">
+Tell us your preferences and we'll suggest the perfect trip.
+</p>
+
+<div class="planner-box">
+
+<div class="input-group">
+
+<label>📍 Starting City</label>
+
+<select id="city">
+
+<option value="">Select City</option>
+<option>Delhi</option>
+<option>Chandigarh</option>
+<option>Ambala</option>
+<option>Ludhiana</option>
+<option>Amritsar</option>
+<option>Other</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>👥 Number of People</label>
+
+<input type="number"
+id="people"
+placeholder="Eg. 4"
+min="1">
+
+</div>
+
+<div class="input-group">
+
+<label>📅 Number of Days</label>
+
+<select id="days">
+
+<option value="">Select Days</option>
+
+<option>2 Days</option>
+
+<option>3 Days</option>
+
+<option>4 Days</option>
+
+<option>5 Days</option>
+
+<option>6+ Days</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>💰 Maximum Budget (Per Person)</label>
+
+<input type="range"
+id="budget"
+min="2000"
+max="30000"
+step="500"
+value="8000">
+
+<p>
+
+₹ <span id="budgetValue">8000</span>
+
+</p>
+
+</div>
+
+<h3 class="section-title">
+
+🎯 What do you want to do?
+
+</h3>
+
+<div class="activity-grid">
+
+<label class="activity-card">
+
+<input
+type="radio"
+name="activity"
+value="Sightseeing">
+
+🏞️
+
+<h4>Sightseeing</h4>
+
+<p>
+
+Visit famous attractions,
+cafés,
+markets
+and viewpoints.
+
+</p>
+
+</label>
+
+<label class="activity-card">
+
+<input
+type="radio"
+name="activity"
+value="Trekking">
+
+🥾
+
+<h4>Trekking + Sightseeing</h4>
+
+<p>
+
+Triund Trek,
+waterfalls,
+viewpoints
+and local attractions.
+
+</p>
+
+</label>
+
+<label class="activity-card">
+
+<input
+type="radio"
+name="activity"
+value="Camping">
+
+🏕️
+
+<h4>Camping + Trek + Sightseeing</h4>
+
+<p>
+
+Camping,
+bonfire,
+Triund,
+stargazing
+and sightseeing.
+
+</p>
+
+</label>
+
+</div>
+
+<h3 class="section-title">
+
+💼 Select Travel Style
+
+</h3>
+
+<div class="package-grid">
+
+<label class="package-card">
+
+<input
+type="radio"
+name="package"
+value="Budget">
+
+🟢
+
+<h3>Budget Backpacker</h3>
+
+<p>
+
+✔ HRTC Bus
+
+<br>
+
+✔ Shared Taxi
+
+<br>
+
+✔ Local Bus
+
+<br>
+
+✔ Hostel Stay
+
+<br>
+
+✔ Budget Food
+
+</p>
+
+</label>
+
+<label class="package-card">
+
+<input
+type="radio"
+name="package"
+value="Comfort">
+
+🟣
+
+<h3>Budget + Comfort</h3>
+
+<p>
+
+✔ Volvo / Train
+
+<br>
+
+✔ Shared Cab
+
+<br>
+
+✔ Homestay
+
+<br>
+
+✔ Better Cafés
+
+<br>
+
+✔ Comfortable Stay
+
+</p>
+
+</label>
+
+<label class="package-card">
+
+<input
+type="radio"
+name="package"
+value="Luxury">
+
+🟠
+
+<h3>Comfortable</h3>
+
+<p>
+
+✔ Private Cab
+
+<br>
+
+✔ Hotels
+
+<br>
+
+✔ Premium Food
+
+<br>
+
+✔ Local Cab
+
+<br>
+
+✔ Luxury Experience
+
+</p>
+
+</label>
+
+</div>
+
+<div class="planner-btn">
+
+<button id="findTrip">
+
+Find My Trip 🚀
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="packages">
+
+<div class="container">
+
+<h2>Choose Your Package 🌍</h2>
+
+<p class="planner-subtitle">
+
+Affordable travel plans specially curated for college students.
+
+</p>
+
+<div class="package-wrapper">
+
+<!-- Budget -->
+
+<div class="trip-card">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200" alt="McLeod Ganj">
+
+<div class="trip-content">
+
+<span class="tag budget-tag">Budget Backpacker</span>
+
+<h3>McLeod Ganj Explorer</h3>
+
+<p>
+
+Perfect for students who want to explore more while spending less.
+
+</p>
+
+<ul>
+
+<li>🚌 HRTC Bus</li>
+
+<li>🚖 Shared Taxi</li>
+
+<li>🏨 Hostel Stay</li>
+
+<li>🍜 Budget Meals</li>
+
+<li>🏞️ Sightseeing</li>
+
+</ul>
+
+<div class="price-box">
+
+<h2>₹12,000</h2>
+
+<p>Approx. Group Cost</p>
+
+</div>
+
+<button class="details-btn" onclick="window.location.href='budget_fin.html'">
+
+View Complete Plan →
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Comfort -->
+
+<div class="trip-card">
+
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200" alt="Triund">
+
+<div class="trip-content">
+
+<span class="tag comfort-tag">Budget + Comfort</span>
+
+<h3>Adventure Explorer</h3>
+
+<p>
+
+A perfect balance of comfort and affordability.
+
+</p>
+
+<ul>
+
+<li>🚆 Train / Volvo</li>
+
+<li>🚕 Shared Cab</li>
+
+<li>🏡 Homestay</li>
+
+<li>☕ Café Experience</li>
+
+<li>🥾 Trek + Sightseeing</li>
+
+</ul>
+
+<div class="price-box">
+
+<h2>₹20,000</h2>
+
+<p>Approx. Group Cost</p>
+
+</div>
+
+<button class="details-btn" onclick="window.location.href='budget-comfort.html'">
+
+View Complete Plan →
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Luxury -->
+
+<div class="trip-card">
+
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200" alt="Camping">
+
+<div class="trip-content">
+
+<span class="tag luxury-tag">Comfortable</span>
+
+<h3>Premium Escape</h3>
+
+<p>
+
+Relax, travel comfortably and enjoy Himachal stress-free.
+
+</p>
+
+<ul>
+
+<li>🚗 Private Cab</li>
+
+<li>🏨 Hotel Stay</li>
+
+<li>🍽️ Premium Food</li>
+
+<li>🏕️ Camping</li>
+
+<li>🌄 Complete Sightseeing</li>
+
+</ul>
+
+<div class="price-box">
+
+<h2>₹35,000</h2>
+
+<p>Approx. Group Cost</p>
+
+</div>
+
+<button class="details-btn" onclick="window.location.href='comfort.html'">
+
+View Complete Plan →
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<div class="container">
+
+<h2>Explore Himachal 📸</h2>
+
+<div class="gallery-grid">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800">
+
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800">
+
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800">
+
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800">
+
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800">
+
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="footer">
+
+<footer>
+
+<h2>🌍 MapBudget</h2>
+
+<p>
+
+Travel Smart. Split the Bill. Make Memories.
+
+</p>
+
+<div class="footer-links">
+
+<a href="#">Instagram</a>
+
+<a href="#">LinkedIn</a>
+
+<a href="#">Contact</a>
+
+<a href="#">Privacy Policy</a>
+
+</div>
+
+<p>
+
+Made with ❤️ for College Students
+
+</p>
+
+</footer>
+
+</section>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

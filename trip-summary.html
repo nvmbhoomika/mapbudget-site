@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Trip Summary | MapBudget</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    margin:0;
+    padding:40px;
+    background:#ece7dc;
+    font-family:Poppins,sans-serif;
+}
+
+.paper{
+    max-width:850px;
+    margin:auto;
+    background:#fffdf6;
+    padding:45px;
+    border-radius:20px;
+    box-shadow:0 20px 50px rgba(0,0,0,.18);
+color:#222;
+}
+
+h1{
+    text-align:center;
+    color:#00897b;
+    margin-bottom:10px;
+}
+
+.tagline{
+    text-align:center;
+    color:#666;
+    margin-bottom:40px;
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    padding:15px 0;
+    border-bottom:1px dashed #ccc;
+    font-size:18px;
+}
+
+.row span:first-child{
+    font-weight:600;
+}
+
+.total{
+    margin-top:35px;
+    padding:20px;
+    background:#e9fff7;
+    border-radius:15px;
+}
+
+.total h2{
+    margin:0;
+    color:#009688;
+}
+
+.btn{
+    display:block;
+    width:300px;
+    margin:40px auto 0;
+    text-align:center;
+    padding:18px;
+    border-radius:50px;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:bold;
+    color:white;
+    background:linear-gradient(90deg,#00bcd4,#00e676);
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="paper">
+
+<h1>🌍 MapBudget Trip Summary</h1>
+
+<p class="tagline">
+Travel Smart. Split the Bill. Make Memories.
+</p>
+
+<div class="row">
+<span>📍 Starting City</span>
+<span id="city"></span>
+</div>
+
+<div class="row">
+<span>👥 Travellers</span>
+<span id="people"></span>
+</div>
+
+<div class="row">
+<span>📅 Days</span>
+<span id="days"></span>
+</div>
+
+<div class="row">
+<span>🎯 Activity</span>
+<span id="activity"></span>
+</div>
+
+<div class="row">
+<span>💼 Package</span>
+<span id="package"></span>
+</div>
+
+<div class="total">
+
+<h2>Estimated Budget</h2>
+
+<div class="row">
+<span>💰 Group Cost</span>
+<span id="groupCost"></span>
+</div>
+
+<div class="row">
+<span>🧑 Per Person</span>
+<span id="perPerson"></span>
+</div>
+
+</div>
+
+<a href="#" class="btn" id="nextBtn">
+View Suggested Trip →
+</a>
+
+</div>
+
+<script src="config.js"></script>
+<script>
+
+function renderTrip(trip){
+
+    document.getElementById("city").innerText = trip.city;
+    document.getElementById("people").innerText = trip.people;
+    document.getElementById("days").innerText = trip.days;
+    document.getElementById("activity").innerText = trip.activity;
+    document.getElementById("package").innerText = trip.package;
+    document.getElementById("groupCost").innerText = "₹" + trip.groupCost;
+    document.getElementById("perPerson").innerText = "₹" + trip.perPerson;
+
+    document.getElementById("nextBtn").onclick=function(){
+
+        if(trip.package==="Budget"){
+            window.location.href="budget_fin.html";
+        }
+        else if(trip.package==="Comfort"){
+            window.location.href="budget-comfort.html";
+        }
+        else{
+            window.location.href="comfort.html";
+        }
+
+    };
+
+}
+
+// Fall back to whatever was saved locally by script.js
+function renderFromLocalStorage(){
+
+    renderTrip({
+        city: localStorage.getItem("city"),
+        people: localStorage.getItem("people"),
+        days: localStorage.getItem("days"),
+        activity: localStorage.getItem("activity"),
+        package: localStorage.getItem("package"),
+        groupCost: localStorage.getItem("groupCost"),
+        perPerson: localStorage.getItem("perPerson")
+    });
+
+}
+
+async function loadTrip(){
+
+    const tripId = localStorage.getItem("tripId");
+
+    if(!tripId){
+        renderFromLocalStorage();
+        return;
+    }
+
+    try{
+
+        const response = await fetch(`${API_BASE_URL}/api/trips/${tripId}`);
+
+        if(!response.ok){
+            throw new Error("Trip not found on server");
+        }
+
+        const trip = await response.json();
+        renderTrip(trip);
+
+    }catch(err){
+
+        console.warn("Could not load trip from backend, using local data:", err);
+        renderFromLocalStorage();
+
+    }
+
+}
+
+loadTrip();
+
+</script>
+
+</body>
+</html>

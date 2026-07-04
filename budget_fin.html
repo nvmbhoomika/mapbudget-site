@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Budget Backpacker | MapBudget</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#f8f7f2;
+    color:#222;
+}
+
+.hero{
+    height:90vh;
+    background:url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1800") center/cover;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    color:white;
+    max-width:800px;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+.hero-content h2{
+    font-weight:400;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#00c896;
+    color:white;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#00a87e;
+}
+
+.container{
+    width:90%;
+    max-width:1150px;
+    margin:auto;
+}
+
+.paper{
+    background:#fffdf5;
+    border-radius:20px;
+    padding:40px;
+    margin:70px auto;
+    box-shadow:0 15px 40px rgba(0,0,0,.1);
+}
+
+.paper h2{
+    color:#00a87e;
+    margin-bottom:20px;
+}
+
+.package-wrapper{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.trip-card{
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.trip-card:hover{
+    transform:translateY(-8px);
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.feature{
+    background:#f6fff8;
+    border-radius:18px;
+    padding:25px;
+    text-align:center;
+    transition:.3s;
+}
+
+.feature:hover{
+    transform:scale(1.05);
+}
+
+.day{
+    margin-top:25px;
+    background:white;
+    padding:25px;
+    border-left:6px solid #00c896;
+    border-radius:15px;
+}
+
+.day h3{
+    margin-top:0;
+    color:#009966;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+🌍 MapBudget
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="#overview">Overview</a></li>
+<li><a href="#itinerary">Itinerary</a></li>
+<li><a href="#gallery">Gallery</a></li>
+
+</ul>
+
+</nav>
+
+<header class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>Budget Backpacker</h1>
+
+<h2>McLeod Ganj • Dharamkot • Bhagsu • Triund</h2>
+
+<p>
+Travel Smart. Split the Bill. Make Memories. 🌍
+</p>
+
+<a href="#overview" class="btn">
+Explore Package
+</a>
+
+</div>
+
+</header>
+
+<section id="overview">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>📌 Package Overview</h2>
+
+<div class="package-wrapper">
+
+<div class="trip-card">
+
+<h3>💰 Approx Budget</h3>
+
+<h1 id="groupBudgetDisplay">
+
+₹12,000
+
+</h1>
+
+<p>
+Approximate group budget for 4 students.
+<br><br>
+
+
+<b id="perPersonDisplay">
+
+₹3,000
+
+</b>
+
+</p>
+
+</div>
+
+<div class="trip-card">
+
+<h3>📍 Route</h3>
+
+<p>
+
+Delhi
+<br>⬇️
+<br>Chandigarh
+<br>⬇️
+<br>Dharamshala
+<br>⬇️
+<br>McLeod Ganj
+<br>⬇️
+<br>Triund Trek
+<br>⬇️
+<br>Return
+
+</p>
+
+</div>
+
+<div class="trip-card">
+
+<h3>🚍 Transport</h3>
+
+<ul>
+
+<li>HRTC Volvo / Bus</li>
+<li>Shared Taxi</li>
+<li>Local Bus</li>
+<li>Scooty Rental (Optional)</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="budget">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>✅ What's Included</h2>
+
+<div class="features">
+
+<div class="feature">
+
+<h3>🚌 Transport</h3>
+
+<p>
+
+Delhi → Chandigarh
+
+<br>
+
+Chandigarh → Dharamshala
+
+<br>
+
+Local Bus
+
+<br>
+
+Shared Taxi
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🏨 Stay</h3>
+
+<p>
+
+Budget Hostel
+
+<br>
+
+Dorm Beds
+
+<br>
+
+Shared Rooms
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🍜 Food</h3>
+
+<p>
+
+Breakfast
+
+<br>
+
+Lunch
+
+<br>
+
+Dinner
+
+<br>
+
+Street Food
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🏕 Adventure</h3>
+
+<p>
+
+Sightseeing
+
+<br>
+
+Triund Trek
+
+<br>
+
+Camping (Optional)
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="itinerary">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>📅 3-Day Itinerary</h2>
+
+<div class="day">
+
+<h3>🌄 Day 1 — Arrival</h3>
+
+<p>
+
+• Overnight journey from Delhi
+
+<br><br>
+
+• Reach Chandigarh
+
+<br><br>
+
+• Volvo/HRTC Bus to Dharamshala
+
+<br><br>
+
+• Check-in Hostel
+
+<br><br>
+
+• Explore McLeod Market
+
+<br><br>
+
+• Café hopping
+
+</p>
+
+</div>
+
+<div class="day">
+
+<h3>🏞 Day 2 — Explore</h3>
+
+<p>
+
+• Dalai Lama Temple
+
+<br><br>
+
+• Bhagsu Waterfall
+
+<br><br>
+
+• Bhagsunag Temple
+
+<br><br>
+
+• Dharamkot Cafés
+
+<br><br>
+
+• Naddi Sunset Point
+
+</p>
+
+</div>
+
+<div class="day">
+
+<h3>🥾 Day 3 — Adventure</h3>
+
+<p>
+
+• Early Morning Triund Trek
+
+<br><br>
+
+• Optional Camping
+
+<br><br>
+
+• Return to McLeod
+
+<br><br>
+
+• Evening Bus to Delhi
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section id="gallery">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>📸 Places You'll Visit</h2>
+
+<div class="gallery-grid">
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900">
+<h3>🏔 Triund Trek</h3>
+<p>One of Himachal's most beautiful beginner-friendly treks.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900">
+<h3>💦 Bhagsu Waterfall</h3>
+<p>Perfect place to relax after exploring McLeod Ganj.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=900">
+<h3>🌄 Naddi View Point</h3>
+<p>Best sunset spot with snow mountain views.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900">
+<h3>🛕 Dalai Lama Temple</h3>
+<p>Peaceful monastery and Tibetan culture.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76c7e?w=900">
+<h3>☕ Dharamkot</h3>
+<p>Hidden cafés with amazing mountain vibes.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900">
+<h3>🏞 McLeod Market</h3>
+<p>Shopping, cafés, local food and souvenirs.</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="cost-breakdown">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>💰 Estimated Cost Breakdown</h2>
+
+<div class="package-wrapper">
+
+<div class="trip-card">
+
+<h3>🚌 Transport</h3>
+
+<ul>
+
+<li>Delhi → Chandigarh : ₹450</li>
+
+<li>Chandigarh → Dharamshala : ₹650</li>
+
+<li>Shared Taxi : ₹200</li>
+
+<li>Local Bus : ₹100</li>
+
+<li>Scooty Rental (Optional) : ₹600</li>
+
+<li><b>Total : ₹2000</b></li>
+
+</ul>
+
+</div>
+
+<div class="trip-card">
+
+<h3>🏨 Stay</h3>
+
+<ul>
+
+<li>Hostel Dorm</li>
+
+<li>₹500/night</li>
+
+<li>2 Nights</li>
+
+<li>Locker Included</li>
+
+<li><b>Total : ₹1000</b></li>
+
+</ul>
+
+</div>
+
+<div class="trip-card">
+
+<h3>🍜 Food</h3>
+
+<ul>
+
+<li>Breakfast</li>
+
+<li>Lunch</li>
+
+<li>Dinner</li>
+
+<li>Snacks & Tea</li>
+
+<li><b>Total : ₹1000</b></li>
+
+</ul>
+
+</div>
+
+<div class="trip-card">
+
+<h3>🛍 Extra Expenses</h3>
+
+<ul>
+
+<li>Shopping</li>
+
+<li>Café Visits</li>
+
+<li>Entry Tickets</li>
+
+<li>Emergency Fund</li>
+
+<li><b>Keep ₹1000 Extra</b></li>
+
+</ul>
+
+</div>
+
+</div>
+
+<h2 style="text-align:center;color:#00b894;margin-top:40px;">
+
+Approx Budget Per Person
+
+<br><br>
+
+₹3000 – ₹4000
+
+</h2>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="hostels">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>🏨 Recommended Hostels</h2>
+
+<div class="package-wrapper">
+
+<div class="trip-card">
+
+<h3>🏠 Zostel McLeod Ganj</h3>
+
+<p>
+
+⭐ 4.8 Rating
+
+<br><br>
+
+₹500–800/night
+
+<br><br>
+
+Bonfire
+
+<br>
+
+Mountain View
+
+<br>
+
+Free WiFi
+
+</p>
+
+</div>
+
+<div class="trip-card">
+
+<h3>🏠 Young Monk Hostel</h3>
+
+<p>
+
+₹600–900/night
+
+<br><br>
+
+Student Friendly
+
+<br>
+
+Common Area
+
+<br>
+
+Free WiFi
+
+</p>
+
+</div>
+
+<div class="trip-card">
+
+<h3>🏠 Backpacker's Inn</h3>
+
+<p>
+
+₹700/night
+
+<br><br>
+
+Mountain Balcony
+
+<br>
+
+Hot Water
+
+<br>
+
+Café
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="transport">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>🛵 Local Transport</h2>
+
+<div class="features">
+
+<div class="feature">
+
+<h3>🛵 Scooty Rental</h3>
+
+<p>
+
+₹500–700/day
+
+<br><br>
+
+Best for groups of 2
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🚖 Shared Taxi</h3>
+
+<p>
+
+₹100–250
+
+<br><br>
+
+Perfect for sightseeing
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🚌 Local Bus</h3>
+
+<p>
+
+₹20–80
+
+<br><br>
+
+Cheapest option
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🚶 Walking</h3>
+
+<p>
+
+Most attractions in McLeod Ganj are within walking distance.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section id="food">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>🍜 Budget Food Guide</h2>
+
+<div class="package-wrapper">
+
+<div class="trip-card">
+
+<h3>🌞 Breakfast</h3>
+
+<p>
+
+Tea ☕
+
+<br><br>
+
+Maggi 🍜
+
+<br><br>
+
+Sandwich 🥪
+
+<br><br>
+
+₹100 – ₹150
+
+</p>
+
+</div>
+
+<div class="trip-card">
+
+<h3>🍛 Lunch</h3>
+
+<p>
+
+Rajma Rice
+
+<br><br>
+
+Veg Thali
+
+<br><br>
+
+Momos
+
+<br><br>
+
+₹150 – ₹250
+
+</p>
+
+</div>
+
+<div class="trip-card">
+
+<h3>🌙 Dinner</h3>
+
+<p>
+
+Pizza
+
+<br><br>
+
+Pasta
+
+<br><br>
+
+Cafe Meals
+
+<br><br>
+
+₹250 – ₹400
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="packing">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>🎒 Things to Carry</h2>
+
+<div class="features">
+
+<div class="feature">
+
+<h3>🧥 Clothes</h3>
+
+<p>
+
+Warm Jacket
+
+<br>
+
+Hoodie
+
+<br>
+
+Track Pants
+
+<br>
+
+Extra Socks
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🥾 Trek Essentials</h3>
+
+<p>
+
+Good Shoes
+
+<br>
+
+Torch
+
+<br>
+
+Power Bank
+
+<br>
+
+Raincoat
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>📄 Documents</h3>
+
+<p>
+
+College ID
+
+<br>
+
+Government ID
+
+<br>
+
+Cash + UPI
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>💊 Medical</h3>
+
+<p>
+
+Basic Medicines
+
+<br>
+
+Band Aid
+
+<br>
+
+Pain Relief Spray
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="tips">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>💡 Student Travel Tips</h2>
+
+<ul style="line-height:2;font-size:18px;">
+
+<li>💚 Use HRTC buses instead of private taxis whenever possible.</li>
+
+<li>💚 Split hotel, taxi and food bills with friends.</li>
+
+<li>💚 Rent a scooty only if you're confident riding in the hills.</li>
+
+<li>💚 Carry cash because small cafés may not accept cards.</li>
+
+<li>💚 Start your Triund trek early in the morning.</li>
+
+<li>💚 Carry a refillable water bottle to save money.</li>
+
+<li>💚 Keep ₹1000–1500 extra for shopping and emergencies.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>❓ Frequently Asked Questions</h2>
+
+<div class="trip-card">
+
+<h3>Can beginners do the Triund Trek?</h3>
+
+<p>✅ Yes. It is one of the easiest Himalayan treks for beginners.</p>
+
+</div>
+
+<br>
+
+<div class="trip-card">
+
+<h3>Is ₹3000–₹4000 enough?</h3>
+
+<p>✅ Yes, if you use hostels, HRTC buses and shared taxis.</p>
+
+</div>
+
+<br>
+
+<div class="trip-card">
+
+<h3>Can girls travel safely?</h3>
+
+<p>✅ Yes. McLeod Ganj is considered one of the safest hill stations. Still, avoid isolated areas late at night.</p>
+
+</div>
+
+<br>
+
+<div class="trip-card">
+
+<h3>Best time to visit?</h3>
+
+<p>🌸 March–June and September–November.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="ending">
+
+<div class="container">
+
+<div class="paper" style="text-align:center;">
+
+<h2>🌍 Travel Smart. Split the Bill. Make Memories.</h2>
+
+<p style="font-size:20px;line-height:1.8;">
+
+College trips don't have to be expensive.
+
+With smart planning, shared transport, budget hostels and local experiences,
+
+you can explore the mountains without emptying your wallet.
+
+❤️ Happy Travelling!
+
+</p>
+
+<a href="index.html" class="btn">
+
+⬅ Back to Home
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer style="background:#111;color:white;text-align:center;padding:40px;">
+
+<h2>🌍 MapBudget</h2>
+
+<p>
+
+Designed for College Students Who Love to Travel.
+
+</p>
+
+<p>
+
+Travel Smart. Split the Bill. Make Memories.
+
+</p>
+
+</footer>
+
+<style>
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.gallery-item{
+background:#fff;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.gallery-item:hover{
+transform:translateY(-8px);
+}
+
+.gallery-item img{
+width:100%;
+height:220px;
+object-fit:cover;
+display:block;
+}
+
+.gallery-item h3{
+padding:15px 20px 0;
+color:#00a87e;
+}
+
+.gallery-item p{
+padding:0 20px 20px;
+line-height:1.6;
+}
+
+.trip-card ul{
+padding-left:18px;
+line-height:1.9;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:38px;
+}
+
+.hero-content h2{
+font-size:22px;
+}
+
+.paper{
+padding:25px;
+}s
+
+}
+
+</style>
+<script>
+
+const group = localStorage.getItem("groupCost");
+const person = localStorage.getItem("perPerson");
+
+if(group){
+    document.getElementById("groupBudgetDisplay").innerText = "₹" + group;
+}
+
+if(person){
+    document.getElementById("perPersonDisplay").innerText = "₹" + person;
+}
+
+</script>
+
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>

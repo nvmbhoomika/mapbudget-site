@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Comfortable Explorer | MapBudget</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#f8f6fc;
+color:#222;
+}
+
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1800") center/cover;
+position:relative;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.overlay{
+position:absolute;
+inset:0;
+background:rgba(20,15,40,.55);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+text-align:center;
+color:white;
+max-width:850px;
+padding:20px;
+animation:fadeUp 1s;
+}
+
+.hero-content h1{
+font-size:65px;
+margin-bottom:10px;
+}
+
+.hero-content h2{
+font-weight:400;
+}
+
+.hero-content p{
+font-size:22px;
+margin:25px 0;
+}
+
+.btn{
+background:#8b5cf6;
+color:white;
+padding:15px 35px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:#6d28d9;
+}
+
+.container{
+width:90%;
+max-width:1180px;
+margin:auto;
+}
+
+.paper{
+background:#fffdfc;
+padding:45px;
+margin:70px auto;
+border-radius:22px;
+box-shadow:0 15px 35px rgba(0,0,0,.1);
+}
+
+.paper h2{
+color:#6d28d9;
+margin-bottom:25px;
+}
+
+.package-wrapper{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.trip-card{
+background:white;
+padding:25px;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.trip-card:hover{
+transform:translateY(-8px);
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.feature{
+background:#f4efff;
+padding:25px;
+border-radius:18px;
+text-align:center;
+transition:.3s;
+}
+
+.feature:hover{
+transform:scale(1.05);
+}
+
+.day{
+background:white;
+padding:25px;
+border-left:6px solid #8b5cf6;
+border-radius:15px;
+margin-top:25px;
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+🌍 MapBudget
+
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="#overview">Overview</a></li>
+
+<li><a href="#itinerary">Itinerary</a></li>
+
+<li><a href="#gallery">Gallery</a></li>
+
+</ul>
+
+</nav>
+
+<header class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>Comfortable Explorer</h1>
+
+<h2>Luxury Without Overspending</h2>
+
+<p>
+
+Premium stays, beautiful cafés, breathtaking views and stress-free travel.
+
+</p>
+
+<a href="#overview" class="btn">
+
+Explore Premium Package
+
+</a>
+
+</div>
+
+</header>
+
+<section id="overview">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>💜 Package Overview</h2>
+
+<div class="package-wrapper">
+
+<div class="trip-card">
+
+<h3>💰 Group Budget</h3>
+
+<h1>₹40,000</h1>
+
+<p>
+
+For 4 People
+
+<br><br>
+
+<b>Per Person :</b>
+
+₹10,000
+
+</p>
+
+</div>
+
+<div class="trip-card">
+
+<h3>🏨 Stay</h3>
+
+<p>
+
+Boutique Hotel
+
+<br>
+
+Mountain View
+
+<br>
+
+Private Room
+
+<br>
+
+Breakfast Included
+
+</p>
+
+</div>
+
+<div class="trip-card">
+
+<h3>🚖 Travel</h3>
+
+<ul>
+
+<li>Volvo Bus</li>
+
+<li>Private Cab</li>
+
+<li>Scooty Rental</li>
+
+<li>Walking Tours</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="included">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>✨ What's Included</h2>
+
+<div class="features">
+
+<div class="feature">
+
+<h3>🏨 Premium Hotel</h3>
+
+<p>
+
+Private Deluxe Room
+
+<br>
+
+Mountain Balcony
+
+<br>
+
+Breakfast Included
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🚖 Comfortable Transport</h3>
+
+<p>
+
+Volvo Bus
+
+<br>
+
+Private Taxi
+
+<br>
+
+Scooty Rental
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🍽 Premium Food</h3>
+
+<p>
+
+Popular Cafés
+
+<br>
+
+Buffet Breakfast
+
+<br>
+
+Dinner
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🏔 Experiences</h3>
+
+<p>
+
+Triund Trek
+
+<br>
+
+Sunset Points
+
+<br>
+
+Shopping
+
+<br>
+
+Photography
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="itinerary">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>📅 Premium 3-Day Itinerary</h2>
+
+<div class="day">
+
+<h3>🌄 Day 1</h3>
+
+<p>
+
+• Volvo Journey
+
+<br><br>
+
+• Check-in Boutique Hotel
+
+<br><br>
+
+• McLeod Market
+
+<br><br>
+
+• Café Dinner
+
+</p>
+
+</div>
+
+<div class="day">
+
+<h3>🌿 Day 2</h3>
+
+<p>
+
+• Bhagsu
+
+<br><br>
+
+• Dalai Lama Temple
+
+<br><br>
+
+• Dharamkot
+
+<br><br>
+
+• Naddi Sunset
+
+</p>
+
+</div>
+
+<div class="day">
+
+<h3>🥾 Day 3</h3>
+
+<p>
+
+• Triund Trek
+
+<br><br>
+
+• Shopping
+
+<br><br>
+
+• Evening Return
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section id="gallery">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>📸 Premium Experiences</h2>
+
+<div class="gallery-grid">
+
+<div class="gallery-item">
+
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900">
+
+<h3>🏔 Triund Trek</h3>
+
+<p>
+
+Enjoy breathtaking Himalayan mountain views with comfortable trekking arrangements.
+
+</p>
+
+</div>
+
+<div class="gallery-item">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900">
+
+<h3>💦 Bhagsu Waterfall</h3>
+
+<p>
+
+Relax beside the beautiful waterfall and enjoy peaceful surroundings.
+
+</p>
+
+</div>
+
+<div class="gallery-item">
+
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=900">
+
+<h3>🌄 Naddi View Point</h3>
+
+<p>
+
+Watch the sunset over the Dhauladhar mountain range.
+
+</p>
+
+</div>
+
+<div class="gallery-item">
+
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900">
+
+<h3>🛕 Dalai Lama Temple</h3>
+
+<p>
+
+Experience Tibetan culture in a peaceful monastery.
+
+</p>
+
+</div>
+
+<div class="gallery-item">
+
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76c7e?w=900">
+
+<h3>☕ Luxury Cafés</h3>
+
+<p>
+
+Enjoy premium cafés with mountain views and delicious food.
+
+</p>
+
+</div>
+
+<div class="gallery-item">
+
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900">
+
+<h3>🏞 Dharamkot</h3>
+
+<p>
+
+Perfect destination for photography and nature lovers.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="budget">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>💰 Premium Cost Breakdown</h2>
+
+<div class="package-wrapper">
+
+<div class="trip-card">
+
+<h3>🚌 Transport</h3>
+
+<ul>
+
+<li>Luxury Volvo Bus</li>
+
+<li>Private Cab</li>
+
+<li>Scooty Rental</li>
+
+<li>Fuel Charges</li>
+
+<li><b>Total : ₹4,500</b></li>
+
+</ul>
+
+</div>
+
+<div class="trip-card">
+
+<h3>🏨 Hotel Stay</h3>
+
+<ul>
+
+<li>Boutique Hotel</li>
+
+<li>Private Deluxe Room</li>
+
+<li>Breakfast Included</li>
+
+<li><b>Total : ₹4,000</b></li>
+
+</ul>
+
+</div>
+
+<div class="trip-card">
+
+<h3>🍽 Food</h3>
+
+<ul>
+
+<li>Premium Breakfast</li>
+
+<li>Lunch</li>
+
+<li>Dinner</li>
+
+<li>Café Visits</li>
+
+<li><b>Total : ₹2,500</b></li>
+
+</ul>
+
+</div>
+
+<div class="trip-card">
+
+<h3>🎁 Extras</h3>
+
+<ul>
+
+<li>Shopping</li>
+
+<li>Photography</li>
+
+<li>Souvenirs</li>
+
+<li>Emergency Fund</li>
+
+<li><b>₹2,000</b></li>
+
+</ul>
+
+</div>
+
+</div>
+
+<h2 style="text-align:center;color:#7c3aed;margin-top:40px;">
+
+Approximate Cost Per Person
+
+<br><br>
+
+₹9,000 – ₹11,000
+
+</h2>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="hotels">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>🏨 Premium Hotels</h2>
+
+<div class="package-wrapper">
+
+<div class="trip-card">
+
+<h3>Fortune Park Moksha</h3>
+
+<p>
+
+⭐⭐⭐⭐
+
+<br><br>
+
+Luxury Rooms
+
+<br>
+
+Swimming Pool
+
+<br>
+
+Spa
+
+<br>
+
+Mountain View
+
+</p>
+
+</div>
+
+<div class="trip-card">
+
+<h3>Hyatt Regency Dharamshala</h3>
+
+<p>
+
+⭐⭐⭐⭐⭐
+
+<br><br>
+
+Luxury Resort
+
+<br>
+
+Infinity Pool
+
+<br>
+
+Fine Dining
+
+</p>
+
+</div>
+
+<div class="trip-card">
+
+<h3>Indraprastha Spa Resort</h3>
+
+<p>
+
+⭐⭐⭐⭐
+
+<br><br>
+
+Premium Stay
+
+<br>
+
+Restaurant
+
+<br>
+
+Garden View
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="transport">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>🚖 Comfortable Transport</h2>
+
+<div class="features">
+
+<div class="feature">
+
+<h3>🚖 Private Cab</h3>
+
+<p>
+
+Comfortable sightseeing
+
+<br><br>
+
+Ideal for families
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🛵 Premium Scooty</h3>
+
+<p>
+
+Easy local travel
+
+<br><br>
+
+₹700–900/day
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🚌 Volvo Bus</h3>
+
+<p>
+
+AC Sleeper
+
+<br><br>
+
+Most comfortable option
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🚶 Leisure Walks</h3>
+
+<p>
+
+Enjoy peaceful walks around cafés, monasteries and markets.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section id="food">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>🍽 Premium Restaurant Guide</h2>
+
+<div class="package-wrapper">
+
+<div class="trip-card">
+
+<h3>☕ Illiterati Café</h3>
+
+<p>
+
+⭐ 4.8 Rating
+
+<br><br>
+
+Mountain View
+
+<br>
+
+Coffee
+
+<br>
+
+Italian Cuisine
+
+<br>
+
+₹500–700/person
+
+</p>
+
+</div>
+
+<div class="trip-card">
+
+<h3>🍝 Jimmy's Italian Kitchen</h3>
+
+<p>
+
+Fresh Pizza
+
+<br>
+
+Pasta
+
+<br>
+
+Desserts
+
+<br>
+
+₹500–800/person
+
+</p>
+
+</div>
+
+<div class="trip-card">
+
+<h3>🥟 Tibet Kitchen</h3>
+
+<p>
+
+Authentic Tibetan Food
+
+<br>
+
+Momos
+
+<br>
+
+Thukpa
+
+<br>
+
+₹400–600/person
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="packing">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>🎒 Packing Checklist</h2>
+
+<div class="features">
+
+<div class="feature">
+
+<h3>👕 Clothing</h3>
+
+<p>
+
+Warm Jacket
+
+<br>
+
+Hoodie
+
+<br>
+
+Comfortable Clothes
+
+<br>
+
+Extra Shoes
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>📱 Gadgets</h3>
+
+<p>
+
+Power Bank
+
+<br>
+
+Camera
+
+<br>
+
+Phone Charger
+
+<br>
+
+Earphones
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>💊 Essentials</h3>
+
+<p>
+
+Medicines
+
+<br>
+
+First Aid Kit
+
+<br>
+
+Sunscreen
+
+<br>
+
+Water Bottle
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>📄 Documents</h3>
+
+<p>
+
+College ID
+
+<br>
+
+Government ID
+
+<br>
+
+Cash
+
+<br>
+
+UPI Apps
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="tips">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>⭐ Premium Travel Tips</h2>
+
+<ul style="line-height:2;font-size:18px;">
+
+<li>✔ Reserve your hotel at least 2 weeks in advance.</li>
+
+<li>✔ Book Volvo buses early during holidays.</li>
+
+<li>✔ Visit cafés during sunset for the best mountain views.</li>
+
+<li>✔ Carry warm clothes even in summer.</li>
+
+<li>✔ Hire a private cab if travelling with family.</li>
+
+<li>✔ Keep extra cash for shopping and emergencies.</li>
+
+<li>✔ Don't miss sunrise at Triund.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<div class="container">
+
+<div class="paper">
+
+<h2>❓ Frequently Asked Questions</h2>
+
+<div class="trip-card">
+
+<h3>Is this package suitable for families?</h3>
+
+<p>
+
+✅ Yes. It includes comfortable hotels, private transport and premium dining.
+
+</p>
+
+</div>
+
+<br>
+
+<div class="trip-card">
+
+<h3>Can senior citizens travel comfortably?</h3>
+
+<p>
+
+✅ Yes. Private transport and better accommodation make the trip convenient.
+
+</p>
+
+</div>
+
+<br>
+
+<div class="trip-card">
+
+<h3>Is Triund Trek compulsory?</h3>
+
+<p>
+
+❌ No. You can skip the trek and enjoy sightseeing instead.
+
+</p>
+
+</div>
+
+<br>
+
+<div class="trip-card">
+
+<h3>Best time to visit?</h3>
+
+<p>
+
+🌸 March–June and September–November.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="ending">
+
+<div class="container">
+
+<div class="paper" style="text-align:center;">
+
+<h2>💜 Comfortable Explorer</h2>
+
+<p style="font-size:20px;line-height:1.8;">
+
+Relax in premium hotels, explore beautiful mountains,
+enjoy amazing cafés, travel comfortably,
+and make unforgettable memories with your friends and family.
+
+<br><br>
+
+🌍 Travel Smart. Travel Comfortably. Travel Happily.
+
+</p>
+
+<a href="index.html" class="btn">
+
+⬅ Back to Home
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer style="background:#3b0764;color:white;text-align:center;padding:40px;">
+
+<h2>🌍 MapBudget</h2>
+
+<p>
+
+Premium Experiences • Comfortable Journeys • Lifetime Memories
+
+</p>
+
+<p>
+
+Designed for Students, Families & Explorers.
+
+</p>
+
+</footer>
+
+<style>
+
+.gallery-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:25px;
+
+margin-top:30px;
+
+}
+
+.gallery-item{
+
+background:white;
+
+border-radius:18px;
+
+overflow:hidden;
+
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+transition:.3s;
+
+}
+
+.gallery-item:hover{
+
+transform:translateY(-8px);
+
+}
+
+.gallery-item img{
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+display:block;
+
+}
+
+.gallery-item h3{
+
+padding:15px 20px 0;
+
+color:#7c3aed;
+
+}
+
+.gallery-item p{
+
+padding:0 20px 20px;
+
+line-height:1.6;
+
+}
+
+.trip-card ul{
+
+padding-left:20px;
+
+line-height:1.8;
+
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+
+font-size:40px;
+
+}
+
+.hero-content h2{
+
+font-size:22px;
+
+}
+
+.paper{
+
+padding:25px;
+
+}
+
+}
+
+</style>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
